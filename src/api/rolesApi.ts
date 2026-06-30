@@ -8,7 +8,7 @@ export const rolesApi = {
     return response.data;
   },
 
-  getById: async (id: number) => {
+  getById: async (id: string) => {
     const response = await api.get<BaseResponse<Role>>(`/roles/${id}`);
     return response.data;
   },
@@ -18,12 +18,12 @@ export const rolesApi = {
     return response.data;
   },
 
-  update: async (id: number, data: { name?: string; slug?: string; description?: string }) => {
+  update: async (id: string, data: { name?: string; slug?: string; description?: string }) => {
     const response = await api.put<BaseResponse<Role>>(`/roles/${id}`, data);
     return response.data;
   },
 
-  delete: async (id: number) => {
+  delete: async (id: string) => {
     const response = await api.delete(`/roles/${id}`);
     return response.data;
   },

@@ -21,7 +21,7 @@ export interface BaseResponse<T> {
 }
 
 export interface Role {
-  id: number;
+  id: string;
   name: string;
   slug: string;
   description: string | null;
@@ -30,7 +30,7 @@ export interface Role {
 }
 
 export interface Permission {
-  id: number;
+  id: string;
   name: string;
   slug: string;
   module: string;
@@ -40,7 +40,7 @@ export interface Permission {
 
 // Extends Auth User
 export interface UserDetail {
-  id: number;
+  id: string;
   name: string;
   email: string;
   status: 'active' | 'inactive' | 'suspended';
@@ -51,7 +51,7 @@ export interface UserDetail {
 }
 
 export interface Resource {
-  id: number;
+  id: string;
   title: string;
   description: string;
   status: 'draft' | 'pending' | 'approved' | 'rejected';
@@ -60,15 +60,15 @@ export interface Resource {
   signature?: string | null;
   has_signature?: boolean;
   /** numeric when not loaded, object when eager-loaded */
-  created_by: number | { id: number; name: string; email: string };
-  updated_by: number | { id: number; name: string; email: string } | null;
-  approved_by?: number | { id: number; name: string; email: string } | null;
+  created_by: string | { id: string; name: string; email: string };
+  updated_by: string | { id: string; name: string; email: string } | null;
+  approved_by?: string | { id: string; name: string; email: string } | null;
   approved_at?: string | null;
   created_at: string;
   updated_at: string;
   deleted_at?: string | null;
-  creator?: { id: number; name: string; email: string };
-  updater?: { id: number; name: string; email: string };
-  approver?: { id: number; name: string; email: string } | null;
+  creator?: { id: string; name: string; email: string };
+  updater?: { id: string; name: string; email: string };
+  approver?: { id: string; name: string; email: string } | null;
 }
 

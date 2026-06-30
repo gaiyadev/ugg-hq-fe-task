@@ -7,7 +7,7 @@ export const permissionsApi = {
     return response.data;
   },
 
-  getById: async (id: number) => {
+  getById: async (id: string) => {
     const response = await api.get<BaseResponse<Permission>>(`/permissions/${id}`);
     return response.data;
   },
@@ -17,12 +17,12 @@ export const permissionsApi = {
     return response.data;
   },
 
-  update: async (id: number, data: { name?: string; slug?: string; module?: string; description?: string }) => {
+  update: async (id: string, data: { name?: string; slug?: string; module?: string; description?: string }) => {
     const response = await api.put<BaseResponse<Permission>>(`/permissions/${id}`, data);
     return response.data;
   },
 
-  delete: async (id: number) => {
+  delete: async (id: string) => {
     const response = await api.delete(`/permissions/${id}`);
     return response.data;
   }

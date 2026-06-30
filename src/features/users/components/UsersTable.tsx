@@ -11,7 +11,7 @@ import { PermissionGate } from '@/components/auth/PermissionGate';
 interface UsersTableProps {
   data: UserDetail[];
   isLoading: boolean;
-  onEdit: (id: number) => void;
+  onEdit: (id: string) => void;
   meta?: PaginationMeta;
   onPageChange: (page: number) => void;
 }

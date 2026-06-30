@@ -15,7 +15,7 @@ export const RolesPage = () => {
     queryFn: () => rolesApi.getAll(),
   });
 
-  const handleManagePermissions = (id: number) => {
+  const handleManagePermissions = (id: string) => {
     setSelectedRoleId(id);
     setIsManagerOpen(true);
   };

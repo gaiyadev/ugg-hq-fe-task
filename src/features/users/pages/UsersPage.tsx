@@ -46,7 +46,7 @@ export const UsersPage = () => {
       }),
   });
 
-  const handleEdit = (id: number) => {
+  const handleEdit = (id: string) => {
     setSelectedUserId(id);
     setIsDialogOpen(true);
   };

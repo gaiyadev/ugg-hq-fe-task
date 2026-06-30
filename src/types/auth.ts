@@ -1,11 +1,11 @@
 export interface User {
-  id: number;
+  id: string;
   name: string;
   email: string;
   status: 'active' | 'inactive' | 'suspended';
   avatar: string | null;
   permissions: string[];
-  roles: Array<{ id: number; name: string; slug: string }>;
+  roles: Array<{ id: string; name: string; slug: string }>;
 }
 
 export interface AuthResponse {

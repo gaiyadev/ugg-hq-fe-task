@@ -19,7 +19,7 @@ export const ResourceDetailsPage = () => {
 
   const { data, isLoading, isError } = useQuery({
     queryKey: ['resource', id],
-    queryFn: () => resourcesApi.getById(Number(id)),
+    queryFn: () => resourcesApi.getById(id!),
     enabled: !!id,
   });
 

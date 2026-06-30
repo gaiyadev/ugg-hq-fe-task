@@ -7,7 +7,7 @@ export const resourcesApi = {
     return response.data;
   },
 
-  getById: async (id: number) => {
+  getById: async (id: string) => {
     const response = await api.get<BaseResponse<Resource>>(`/resources/${id}`);
     return response.data;
   },
@@ -17,32 +17,32 @@ export const resourcesApi = {
     return response.data;
   },
 
-  update: async (id: number, data: { title?: string; description?: string; status?: string }) => {
+  update: async (id: string, data: { title?: string; description?: string; status?: string }) => {
     const response = await api.put<BaseResponse<Resource>>(`/resources/${id}`, data);
     return response.data;
   },
 
-  delete: async (id: number) => {
+  delete: async (id: string) => {
     const response = await api.delete(`/resources/${id}`);
     return response.data;
   },
 
-  approve: async (id: number) => {
+  approve: async (id: string) => {
     const response = await api.post<BaseResponse<Resource>>(`/resources/${id}/approve`);
     return response.data;
   },
 
-  reject: async (id: number) => {
+  reject: async (id: string) => {
     const response = await api.post<BaseResponse<Resource>>(`/resources/${id}/reject`);
     return response.data;
   },
 
-  submit: async (id: number) => {
+  submit: async (id: string) => {
     const response = await api.post<BaseResponse<Resource>>(`/resources/${id}/submit`);
     return response.data;
   },
 
-  verifySignature: async (id: number) => {
+  verifySignature: async (id: string) => {
     const response = await api.get<{
       data: {
         resource_id: number;

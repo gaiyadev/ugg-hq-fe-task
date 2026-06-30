@@ -16,9 +16,9 @@ import { PermissionGate } from '@/components/auth/PermissionGate';
 interface ResourcesTableProps {
   data: Resource[];
   isLoading: boolean;
-  onView: (id: number) => void;
+  onView: (id: string) => void;
   onEdit: (resource: Resource) => void;
-  onDelete: (id: number) => void;
+  onDelete: (id: string) => void;
   meta?: PaginationMeta;
   onPageChange: (page: number) => void;
 }

@@ -7,8 +7,8 @@ import type { Role } from '@/types/models';
 interface RolesTableProps {
   data: Role[];
   isLoading: boolean;
-  onEdit: (id: number) => void;
-  onManagePermissions: (id: number) => void;
+  onEdit: (id: string) => void;
+  onManagePermissions: (id: string) => void;
 }
 
 export const RolesTable = ({ data, isLoading, onEdit, onManagePermissions }: RolesTableProps) => {

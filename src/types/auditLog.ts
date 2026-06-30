@@ -1,5 +1,5 @@
 export interface AuditLog {
-  id: number;
+  id: string;
   user_id: number;
   action: string;
   entity_type: string;
@@ -8,5 +8,5 @@ export interface AuditLog {
   ip_address: string | null;
   user_agent: string | null;
   created_at: string;
-  user?: { id: number; name: string };
+  user?: { id: string; name: string };
 }

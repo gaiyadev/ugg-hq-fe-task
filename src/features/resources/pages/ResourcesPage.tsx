@@ -56,7 +56,7 @@ export const ResourcesPage = () => {
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [editingResource, setEditingResource] = useState<Resource | null>(null);
   
-  const [deleteDialogData, setDeleteDialogData] = useState<{ isOpen: boolean; id: number | null }>({
+  const [deleteDialogData, setDeleteDialogData] = useState<{ isOpen: boolean; id: string | null }>({
     isOpen: false,
     id: null,
   });
@@ -92,7 +92,7 @@ export const ResourcesPage = () => {
     setIsDialogOpen(true);
   };
 
-  const handleDeleteRequest = (id: number) => {
+  const handleDeleteRequest = (id: string) => {
     setDeleteDialogData({ isOpen: true, id });
   };
 
@@ -102,7 +102,7 @@ export const ResourcesPage = () => {
     }
   };
 
-  const handleView = (id: number) => {
+  const handleView = (id: string) => {
     navigate(`/resources/${id}`);
   };
 

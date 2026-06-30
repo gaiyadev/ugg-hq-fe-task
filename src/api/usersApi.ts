@@ -7,7 +7,7 @@ export const usersApi = {
     return response.data;
   },
 
-  getById: async (id: number) => {
+  getById: async (id: string) => {
     const response = await api.get<BaseResponse<UserDetail>>(`/users/${id}`);
     return response.data;
   },
@@ -17,22 +17,22 @@ export const usersApi = {
     return response.data;
   },
 
-  update: async (id: number, data: any) => {
+  update: async (id: string, data: any) => {
     const response = await api.put<BaseResponse<UserDetail>>(`/users/${id}`, data);
     return response.data;
   },
 
-  delete: async (id: number) => {
+  delete: async (id: string) => {
     const response = await api.delete(`/users/${id}`);
     return response.data;
   },
 
-  assignRole: async (userId: number, roleId: number) => {
+  assignRole: async (userId: string, roleId: number) => {
     const response = await api.post(`/users/${userId}/roles`, { role_id: roleId });
     return response.data;
   },
 
-  removeRole: async (userId: number, roleId: number) => {
+  removeRole: async (userId: string, roleId: number) => {
     const response = await api.delete(`/users/${userId}/roles/${roleId}`);
     return response.data;
   }

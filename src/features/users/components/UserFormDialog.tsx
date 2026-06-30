@@ -91,7 +91,7 @@ type FormValues = CreateFormValues | EditFormValues;
 interface UserFormDialogProps {
   isOpen: boolean;
   onClose: () => void;
-  userId: number | null;
+  userId: string | null;
 }
 
 // ─── Component ────────────────────────────────────────────────────────────────
